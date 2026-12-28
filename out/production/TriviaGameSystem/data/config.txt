@@ -1,0 +1,3 @@
+minPlayers=2
+maxPlayers=4
+questionTimer=15
