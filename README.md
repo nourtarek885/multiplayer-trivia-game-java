@@ -161,14 +161,13 @@ Make sure the working directory is set to the project root so the application ca
 
 ## ⚙️ Game Configuration
 
-The game configuration is stored in:
+The game settings are stored in `src/data/config.txt`.
 
-`src/data/config.txt`
-
-It includes:
-- Minimum number of players.
-- Maximum number of players.
-- Question timer duration.
+| Setting | Value | Description |
+|---|---:|---|
+| minPlayers | 2 | Minimum players required |
+| maxPlayers | 4 | Maximum players allowed |
+| questionTimer | 15 seconds | Time allowed to answer each question |
 
 ## 📋 Design Assumptions
 
